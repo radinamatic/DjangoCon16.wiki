@@ -1,5 +1,3 @@
-### Talk Abstract
-
 #### KA Lite & me
 *(~ 5 minutes)*
 -   Who we are and how did we meet?
